@@ -109,7 +109,7 @@ body {
     }
 }
 
-@media only screen and (max-width: 625px) {
+@media (max-width: 625px) {
     body {
         flex-direction: column;
     }
@@ -125,5 +125,40 @@ body {
         padding: 0;
         padding: 3em;
         width: 300px;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .section h1,
+    .section .content {
+        text-align: center;
+    }
+
+    .section .content {
+        font-size: 1.1rem;
+        margin-bottom: 2em;
+        line-height: 1.75em;
+    }
+
+    .section .content-wrapper {
+        margin-right: 0;
+    }
+
+    .section ul {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .section ul li {
+        margin-bottom: 2em;
+    }
+
+    .section ul h2 {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 0.25em;
+    }
+
+    .section ul p {
+        font-size: 1.05rem;
     }
 }
