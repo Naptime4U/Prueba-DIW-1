@@ -59,11 +59,31 @@ body {
 }
 
 .section .content-wrapper {
-  margin-right: 2em;
+    margin-right: 2em;
 }
 
 .section .content {
-  color: var(--neu-trans-white);
-  line-height: 1.5em;
-  margin-bottom: 5em;
+    color: var(--neu-trans-white);
+    /* Marca la altura entre las lineas de texto, puedes encontrar esta propiedad en mdn web docs */
+    line-height: 1.5em;
+    margin-bottom: 5em;
+}
+
+.section ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  letter-spacing: 1px;
+}
+
+.section ul h2 {
+  color: var(--neu-white);
+  margin-bottom: 0.3em;
+}
+
+.section ul p {
+  font-family: "Lexend Deca", sans-serif;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+
 }
